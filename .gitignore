@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+datasets/
+runs/
+checkpoints/
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+*.conch
+*.npz
+*.nii
+*.nii.gz
+*.dcm
+*.svs
